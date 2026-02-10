@@ -32,6 +32,8 @@ DerivedData/
 *.dSYM.zip
 *.dSYM
 .swiftpm/
+.build/
+Package.resolved
 
 # IDE
 .idea/
