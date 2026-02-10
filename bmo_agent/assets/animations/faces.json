@@ -1,0 +1,92 @@
+{
+  "expressions": {
+    "idle": {
+      "frames": ["idle_01.png", "idle_01.png", "idle_01.png", "idle_02.png", "idle_01.png", "idle_01.png", "idle_03.png"],
+      "frame_duration_ms": 500,
+      "loop": true,
+      "description": "Default idle with occasional blinks"
+    },
+    "happy": {
+      "frames": ["happy_01.png", "happy_02.png"],
+      "frame_duration_ms": 400,
+      "loop": true,
+      "description": "Happy arc eyes with smile"
+    },
+    "thinking": {
+      "frames": ["thinking_01.png", "thinking_02.png", "thinking_03.png", "thinking_04.png"],
+      "frame_duration_ms": 600,
+      "loop": true,
+      "description": "Eyes looking around, ellipsis animating"
+    },
+    "listening": {
+      "frames": ["listening_01.png", "listening_02.png", "listening_03.png"],
+      "frame_duration_ms": 300,
+      "loop": true,
+      "description": "Large attentive eyes with sound wave indicators"
+    },
+    "speaking": {
+      "frames": ["speaking_01.png", "speaking_02.png", "speaking_03.png", "speaking_04.png"],
+      "frame_duration_ms": 150,
+      "loop": true,
+      "description": "Mouth animation for speech"
+    },
+    "processing": {
+      "frames": ["processing_01.png", "processing_02.png", "processing_03.png", "processing_04.png", "processing_05.png", "processing_06.png", "processing_07.png", "processing_08.png"],
+      "frame_duration_ms": 125,
+      "loop": true,
+      "description": "Loading spinner animation"
+    },
+    "greeting": {
+      "frames": ["greeting_01.png", "greeting_02.png", "greeting_03.png"],
+      "frame_duration_ms": 400,
+      "loop": false,
+      "description": "Wave hello animation"
+    },
+    "error": {
+      "frames": ["error_01.png", "error_02.png"],
+      "frame_duration_ms": 500,
+      "loop": true,
+      "description": "X_X eyes with zigzag mouth"
+    },
+    "sleeping": {
+      "frames": ["sleeping_01.png", "sleeping_02.png", "sleeping_03.png"],
+      "frame_duration_ms": 1000,
+      "loop": true,
+      "description": "Closed eyes with floating Z particles"
+    },
+    "excited": {
+      "frames": ["excited_01.png", "excited_02.png", "excited_03.png"],
+      "frame_duration_ms": 200,
+      "loop": true,
+      "description": "Star eyes with sparkles"
+    },
+    "confused": {
+      "frames": ["confused_01.png", "confused_02.png"],
+      "frame_duration_ms": 600,
+      "loop": true,
+      "description": "Asymmetric eyes with question mark"
+    },
+    "surprised": {
+      "frames": ["surprised_01.png", "surprised_02.png"],
+      "frame_duration_ms": 300,
+      "loop": false,
+      "description": "Big round eyes and O mouth"
+    },
+    "farewell": {
+      "frames": ["farewell_01.png", "farewell_02.png", "farewell_03.png"],
+      "frame_duration_ms": 500,
+      "loop": false,
+      "description": "Gentle smile with heart"
+    }
+  },
+  "state_to_expression": {
+    "STARTUP": "processing",
+    "IDLE": "idle",
+    "WAKE_DETECTED": "excited",
+    "LISTENING": "listening",
+    "THINKING": "thinking",
+    "TOOL_USING": "processing",
+    "SPEAKING": "speaking",
+    "ERROR": "error"
+  }
+}

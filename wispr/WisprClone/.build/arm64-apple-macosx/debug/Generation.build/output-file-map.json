@@ -1,0 +1,68 @@
+{
+  "": {
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/master.swiftdeps"
+  },
+  "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/checkouts/swift-transformers/Sources/Generation/Decoders.swift": {
+    "dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/Decoders.d",
+    "object": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/Decoders.swift.o",
+    "swiftmodule": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/Decoders~partial.swiftmodule",
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/Decoders.swiftdeps",
+    "diagnostics": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/Decoders.dia"
+  },
+  "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/checkouts/swift-transformers/Sources/Generation/Generation.swift": {
+    "dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/Generation.d",
+    "object": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/Generation.swift.o",
+    "swiftmodule": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/Generation~partial.swiftmodule",
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/Generation.swiftdeps",
+    "diagnostics": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/Generation.dia"
+  },
+  "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/checkouts/swift-transformers/Sources/Generation/GenerationConfig.swift": {
+    "dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/GenerationConfig.d",
+    "object": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/GenerationConfig.swift.o",
+    "swiftmodule": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/GenerationConfig~partial.swiftmodule",
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/GenerationConfig.swiftdeps",
+    "diagnostics": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/GenerationConfig.dia"
+  },
+  "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/checkouts/swift-transformers/Sources/Generation/LogitsWarper/LogitsProcessor.swift": {
+    "dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/LogitsProcessor.d",
+    "object": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/LogitsProcessor.swift.o",
+    "swiftmodule": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/LogitsProcessor~partial.swiftmodule",
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/LogitsProcessor.swiftdeps",
+    "diagnostics": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/LogitsProcessor.dia"
+  },
+  "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/checkouts/swift-transformers/Sources/Generation/LogitsWarper/MinPLogitsWarper.swift": {
+    "dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/MinPLogitsWarper.d",
+    "object": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/MinPLogitsWarper.swift.o",
+    "swiftmodule": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/MinPLogitsWarper~partial.swiftmodule",
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/MinPLogitsWarper.swiftdeps",
+    "diagnostics": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/MinPLogitsWarper.dia"
+  },
+  "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/checkouts/swift-transformers/Sources/Generation/LogitsWarper/RepetitionPenaltyLogitsProcessor.swift": {
+    "dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/RepetitionPenaltyLogitsProcessor.d",
+    "object": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/RepetitionPenaltyLogitsProcessor.swift.o",
+    "swiftmodule": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/RepetitionPenaltyLogitsProcessor~partial.swiftmodule",
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/RepetitionPenaltyLogitsProcessor.swiftdeps",
+    "diagnostics": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/RepetitionPenaltyLogitsProcessor.dia"
+  },
+  "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/checkouts/swift-transformers/Sources/Generation/LogitsWarper/TemperatureLogitsWarper.swift": {
+    "dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TemperatureLogitsWarper.d",
+    "object": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TemperatureLogitsWarper.swift.o",
+    "swiftmodule": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TemperatureLogitsWarper~partial.swiftmodule",
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TemperatureLogitsWarper.swiftdeps",
+    "diagnostics": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TemperatureLogitsWarper.dia"
+  },
+  "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/checkouts/swift-transformers/Sources/Generation/LogitsWarper/TopKLogitsWarper.swift": {
+    "dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TopKLogitsWarper.d",
+    "object": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TopKLogitsWarper.swift.o",
+    "swiftmodule": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TopKLogitsWarper~partial.swiftmodule",
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TopKLogitsWarper.swiftdeps",
+    "diagnostics": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TopKLogitsWarper.dia"
+  },
+  "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/checkouts/swift-transformers/Sources/Generation/LogitsWarper/TopPLogitsWarper.swift": {
+    "dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TopPLogitsWarper.d",
+    "object": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TopPLogitsWarper.swift.o",
+    "swiftmodule": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TopPLogitsWarper~partial.swiftmodule",
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TopPLogitsWarper.swiftdeps",
+    "diagnostics": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Generation.build/TopPLogitsWarper.dia"
+  }
+}

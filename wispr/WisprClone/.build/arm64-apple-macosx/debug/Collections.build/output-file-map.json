@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Collections.build/master.swiftdeps"
+  },
+  "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/checkouts/swift-collections/Sources/Collections/Collections.swift": {
+    "dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Collections.build/Collections.d",
+    "object": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Collections.build/Collections.swift.o",
+    "swiftmodule": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Collections.build/Collections~partial.swiftmodule",
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Collections.build/Collections.swiftdeps",
+    "diagnostics": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/Collections.build/Collections.dia"
+  }
+}

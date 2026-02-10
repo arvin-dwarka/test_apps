@@ -1,0 +1,25 @@
+# BMO Agent dependencies
+# Install with: pip install -r requirements.txt
+
+# --- Core (Phase 1) ---
+ollama>=0.4              # LLM via Ollama HTTP API
+
+# --- TTS (Phase 2) ---
+# No dependencies — uses macOS 'say' command
+
+# --- STT (Phase 3) ---
+mlx-whisper>=0.4         # Speech-to-text (Apple Silicon optimized)
+sounddevice>=0.4         # Audio I/O
+numpy>=1.26              # Audio array handling
+
+# --- Tools (Phase 4) ---
+opencv-python>=4.9       # Camera capture
+duckduckgo-search>=6.0   # Web search tool
+psutil>=5.9              # System info tool
+requests>=2.31           # Weather API calls
+
+# --- GUI (Phase 5) ---
+# PyQt6>=6.6             # Uncomment when ready for GUI
+
+# --- Wake Word (Phase 6) ---
+# openwakeword>=0.6      # Uncomment when ready for wake word

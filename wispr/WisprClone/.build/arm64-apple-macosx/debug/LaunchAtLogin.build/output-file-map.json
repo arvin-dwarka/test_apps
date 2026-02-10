@@ -1,0 +1,12 @@
+{
+  "": {
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/LaunchAtLogin.build/master.swiftdeps"
+  },
+  "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/checkouts/LaunchAtLogin-Modern/Sources/LaunchAtLogin/LaunchAtLogin.swift": {
+    "dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/LaunchAtLogin.build/LaunchAtLogin.d",
+    "object": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/LaunchAtLogin.build/LaunchAtLogin.swift.o",
+    "swiftmodule": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/LaunchAtLogin.build/LaunchAtLogin~partial.swiftmodule",
+    "swift-dependencies": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/LaunchAtLogin.build/LaunchAtLogin.swiftdeps",
+    "diagnostics": "/Users/arvin/Documents/Repos/test_apps/wispr/WisprClone/.build/arm64-apple-macosx/debug/LaunchAtLogin.build/LaunchAtLogin.dia"
+  }
+}

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple bird shape for placeholder icon -->
+    <path
+        android:fillColor="#F5F500"
+        android:pathData="M54,35 C65,35 74,44 74,55 C74,66 65,75 54,75 C43,75 34,66 34,55 C34,44 43,35 54,35 Z"/>
+    <!-- Eye -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M62,50 C64,50 66,52 66,54 C66,56 64,58 62,58 C60,58 58,56 58,54 C58,52 60,50 62,50 Z"/>
+    <!-- Beak -->
+    <path
+        android:fillColor="#FF6600"
+        android:pathData="M74,55 L88,55 L74,62 Z"/>
+</vector>

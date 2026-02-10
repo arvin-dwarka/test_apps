@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#87CEEB</color>
+    <color name="sky_blue">#87CEEB</color>
+    <color name="bird_yellow">#F5F500</color>
+    <color name="pipe_green">#5CFF5B</color>
+</resources>
